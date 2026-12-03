@@ -2,7 +2,7 @@
 
 An interactive Streamlit + Plotly dashboard for analysing sales, profit and shipping performance of a retail company (8,399 real orders, 2009–2012). Built for **BIDM – Section 5, Assignment 3**.
 
-🔗 **Live app:** _paste your Streamlit Community Cloud URL here_
+🔗 **Live app:** https://superstore-bi.streamlit.app/
 
 ![Dashboard screenshot](screenshot.png)
 
